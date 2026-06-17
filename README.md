@@ -1,0 +1,2 @@
+# requests-cmake
+requests 的 CMake 版本，支持 tls、http2、ja3、ja4 指纹自定义
